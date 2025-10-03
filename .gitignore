@@ -1,0 +1,16 @@
+# Ignore virtual environment
+myenv/
+venv/
+.env/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE/editor folders
+.vscode/
+.idea/
+
+# Other
+.DS_Store
